@@ -1,5 +1,7 @@
 # Slaide MCP Server – AI Presentation Maker for PowerPoint, Word and Excel
 
+[![Slaide MCP connector](https://glama.ai/mcp/connectors/de.slaide/slaide/badges/score.svg)](https://glama.ai/mcp/connectors/de.slaide/slaide)
+
 [Slaide](https://www.slaide.de) is an AI presentation maker and slide deck generator. This MCP server connects your AI assistant to Slaide so it can **build, edit and export PowerPoint presentations, Word documents and Excel workbooks** straight from chat. Everything lands in your own Slaide library, where you can keep editing by hand.
 
 - **Server URL:** `https://app.slaide.de/api/mcp`
@@ -74,6 +76,7 @@ More setup guides: [Slaide for AI assistants](https://www.slaide.de/ai-assistant
 
 ## Listings
 
+- [Glama MCP Connector (`de.slaide/slaide`)](https://glama.ai/mcp/connectors/de.slaide/slaide)
 - Official MCP Registry: `de.slaide/slaide`
 - [LobeHub](https://lobehub.com/mcp/slaide)
 - [skills.sh](https://skills.sh/lugier/slaide-skills/ai-presentation-maker)
